@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="pt-br">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Frontend - Prática Docker</title>
+  </head>
+  <body>
+    <h1>Frontend: Prática Docker</h1>
+    <p id="msg">Carregando mensagem do backend...</p>
+
+    <script>
+      fetch('http://localhost:8081/api/hello')
+        .then(r => r.json())
+        .then(j => document.getElementById('msg').textContent = j.message)
+        .catch(() => document.getElementById('msg').textContent = 'Não foi possível contatar o backend.');
+    </script>
+  </body>
+</html>

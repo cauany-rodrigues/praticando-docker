@@ -1,0 +1,11 @@
+target/
+*.log
+.git
+.gitignore
+Dockerfile
+.dockerignore
+.idea/
+*.iml
+/.mvn
+/.settings
+node_modules/
